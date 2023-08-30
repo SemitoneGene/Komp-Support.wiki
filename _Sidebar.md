@@ -8,11 +8,11 @@
 * [Playback][playback]
 * [Sharing][sharing]
 
-[home]: https://github.com/myproject/wiki/Home
-[gettingstarted]: https://github.com/myproject/wiki/Getting-Started
-[writingmusic]: https://github.com/myproject/wiki/User-manual
-[text]: https://github.com/myproject/wiki/Text
-[symbols]: https://github.com/myproject/wiki/Symbols
-[selections]: https://github.com/myproject/wiki/Selections
-[playback]: https://github.com/myproject/wiki/Playback
-[sharing]: https://github.com/myproject/wiki/Sharing
+[home]: https://github.com/Komp-Support/wiki/Home
+[gettingstarted]: https://github.com/Komp-Support/wiki/Getting-Started
+[writingmusic]: https://github.com/Komp-Support/wiki/User-manual
+[text]: https://github.com/Komp-Support/wiki/Text
+[symbols]: https://github.com/Komp-Support/wiki/Symbols
+[selections]: https://github.com/Komp-Support/wiki/Selections
+[playback]: https://github.com/Komp-Support/wiki/Playback
+[sharing]: https://github.com/Komp-Support/wiki/Sharing
