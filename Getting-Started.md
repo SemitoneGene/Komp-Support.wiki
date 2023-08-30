@@ -11,3 +11,13 @@ You can listen to your composition but Komp is not a digital audio workstation.
 Everything about Komp has been designed to assist you in the creation and composition of your ideas using music notation.
 
 Komp requires an **Apple Pencil** to enter music notation. **Use your fingers to scroll around and zoom** in and out of your composition.
+
+# Creating a New Score
+
+# The Toolbar
+
+# The Sidebar
+
+# Settings
+
+# Saving
