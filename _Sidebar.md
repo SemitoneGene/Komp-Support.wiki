@@ -1,4 +1,4 @@
-### Komp Help
+# Komp Help
 * [Home][home]
 * [Getting Started][gettingstarted]
 * [Text][text]
