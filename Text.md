@@ -1,13 +1,13 @@
-#Repeats
+# Repeats
 
-#Tempo
+# Tempo
 
-#Lyrics
+# Lyrics
 
-#Techniques
+# Techniques
 
-#Expressions
+# Expressions
 
-#Dynamics
+# Dynamics
 
-#Score Info
+# Score Info
