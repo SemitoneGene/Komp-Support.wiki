@@ -10,7 +10,7 @@
 
 [home]: https://github.com/SemitoneGene/Komp-Support/wiki/Home
 [gettingstarted]: https://github.com/SemitoneGene/Komp-Support/wiki/Getting-Started
-[writingmusic]: https://github.com/SemitoneGene/Komp-Support/wiki/User-manual
+[writingmusic]: https://github.com/SemitoneGene/Komp-Support/wiki/Writing-Music
 [text]: https://github.com/SemitoneGene/Komp-Support/wiki/Text
 [symbols]: https://github.com/SemitoneGene/Komp-Support/wiki/Symbols
 [selections]: https://github.com/SemitoneGene/Komp-Support/wiki/Selections
