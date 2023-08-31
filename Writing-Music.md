@@ -50,7 +50,13 @@ It’s possible to add notes within a beam group even after Komp has converted y
 
 **Naturals**: Drawn in two strokes, like an L and then an upside-down L.
 
-# Slus and Ties
+# Slurs and Ties
+
+**Ties**: Draw an arc between two notes of the same pitch.
+
+**Slurs**: Draw an arc above or below two or more notes of different pitch. Komp will place the slur according to customary engraving rules. 
+
+**Tying chords**:  Tying chords can require a bit more finesse than tying a single note.  To tie a single note that is part of a chord, draw a line from one notehead to the other without much arc like this.
 
 # Articulations
 
@@ -64,7 +70,7 @@ It’s possible to add notes within a beam group even after Komp has converted y
 
 # Clefs
 
-# Barlings
+# Barlines
 
 # Note Durations
 
