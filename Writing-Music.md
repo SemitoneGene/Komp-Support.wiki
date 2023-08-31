@@ -24,7 +24,7 @@ It’s possible to add notes within a beam group even after Komp has converted y
 
 **Augmentation dots**: These are best drawn by a simple tap to the right of a note. Depending on how precisely you tap, it appear as tiny as one pixel prior to Komp recognizing it, but don’t worry, it’s there. Both single- and double-augmented dots are supported.
 
-**Chords**: Simply add more notes above or below the initial note. This can be done before or after StaffPad has recognized your manuscript.
+**Chords**: Simply add more notes above or below the initial note. This can be done before or after Komp has recognized your manuscript.
 
 **Tuplets**: For many tuplets, simply write the music naturally, beaming notes together, and Komp will infer from context whether a tuplet is present. In most cases it is not even necessary to draw the numeral. For instance, Komp will assume that, in 4/4 time, three eighth notes beamed together is a triplet, and five sixteenth notes beams together is a quintuplet.
 
