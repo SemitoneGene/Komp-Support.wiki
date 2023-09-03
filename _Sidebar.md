@@ -1,5 +1,3 @@
-<link rel="stylesheet" href="custom.css">
-
 # Komp Help
 * [Home][home]
 * [Getting Started][gettingstarted]
@@ -20,3 +18,4 @@
 [playback]: https://github.com/SemitoneGene/Komp-Support/wiki/Playback
 [sharing]: https://github.com/SemitoneGene/Komp-Support/wiki/Sharing
 [trainer]: https://github.com/SemitoneGene/Komp-Support/wiki/Trainer
+
