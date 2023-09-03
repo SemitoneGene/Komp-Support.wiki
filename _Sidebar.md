@@ -1,13 +1,13 @@
 # Komp Help
-* [Home][home]
-* [Getting Started][gettingstarted]
-* [Writing Music][writingmusic]
-* [Text][text]
-* [Symbols and Lines][symbols]
-* [Selections][selections]
-* [Playback][playback]
-* [Sharing][sharing]
-* [Trainer][trainer]
+* ### [Home][home]
+* ### [Getting Started][gettingstarted]
+* ### [Writing Music][writingmusic]
+* ### [Text][text]
+* ### [Symbols and Lines][symbols]
+* ### [Selections][selections]
+* ### [Playback][playback]
+* ### [Sharing][sharing]
+* ### [Trainer][trainer]
 
 [home]: https://github.com/SemitoneGene/Komp-Support/wiki/Home
 [gettingstarted]: https://github.com/SemitoneGene/Komp-Support/wiki/Getting-Started
