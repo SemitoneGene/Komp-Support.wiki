@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="custom.css">
+
 # Komp Help
 * [Home][home]
 * [Getting Started][gettingstarted]
